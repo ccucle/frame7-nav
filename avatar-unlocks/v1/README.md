@@ -1,3 +1,7 @@
+# UnlockDex 1.12.36
+- Added Kalos Generation VI cards and non-pixel illustrations for National Dex #0650 to #0721.
+- Existing Sylveon ownership, old illustrations and all desktop walking motions remain intact.
+
 # UnlockDex 1.12.35
 - Replaced all 649 Generation I-V card images with non-pixel Pokemon artwork.
 - Desktop sprites and unlock, evolution, and shop rules are unchanged.
