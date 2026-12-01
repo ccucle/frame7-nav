@@ -1,3 +1,7 @@
+# UnlockDex 1.12.38
+- Added 304 Generation VII-IX Pokemon cards and non-pixel artwork for National Dex #0722 to #1025.
+- Existing Pokemon and Digimon art, desktop walking motions and avatar data remain unchanged.
+
 # UnlockDex 1.12.37
 - Added illustrations for all 524 Digimon cards, including white PawnChessmon. Owned cards use color and locked cards use grayscale.
 - Artwork sources: Bandai Digimon Encyclopedia and supplementary character artwork catalogued by Wikimon.
