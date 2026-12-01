@@ -1,3 +1,7 @@
+# UnlockDex 1.12.34
+- Registered all 156 Unova Pokemon cards and original left and right walking motions.
+- Added Lv.40–50 Unova routes and the 93 ordinary Sinnoh collection gate. Existing prices and earlier generations are unchanged.
+
 # UnlockDex 1.12.33
 - Registered 107 Sinnoh Pokemon cards and desktop motions, retaining three existing motions.
 - Aligned Pokemon unlock levels for generations I–IV and fixed National Dex card ordering. Stone Powder prices are unchanged.
