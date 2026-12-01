@@ -1,3 +1,7 @@
+# UnlockDex 1.12.39
+- Added 94 illustrated Mega Pokemon cards inside the existing Pokemon tab. Read-only catalog, no changes to unlock or battle rules.
+- Existing Pokemon and Digimon art, desktop walking motions and avatar data remain unchanged.
+
 # UnlockDex 1.12.38
 - Added 304 Generation VII-IX Pokemon cards and non-pixel artwork for National Dex #0722 to #1025.
 - Existing Pokemon and Digimon art, desktop walking motions and avatar data remain unchanged.
