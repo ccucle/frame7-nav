@@ -1,3 +1,7 @@
+# UnlockDex 1.12.35
+- Replaced all 649 Generation I-V card images with non-pixel Pokemon artwork.
+- Desktop sprites and unlock, evolution, and shop rules are unchanged.
+
 # UnlockDex 1.12.34
 - Registered all 156 Unova Pokemon cards and original left and right walking motions.
 - Added Lv.40–50 Unova routes and the 93 ordinary Sinnoh collection gate. Existing prices and earlier generations are unchanged.
