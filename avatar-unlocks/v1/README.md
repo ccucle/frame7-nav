@@ -1,3 +1,7 @@
+# UnlockDex 1.12.32
+- Added desktop walking motions for 135 Hoenn Pokemon, including left/right frames.
+- Cards, Stone Powder purchases, evolutions, and earlier generations remain unchanged.
+
 # UnlockDex 1.12.31
 - 135 Hoenn cards and generation, evolution, and special-purchase rules.
 - Card registration only; new artwork and walk animations are not included.
