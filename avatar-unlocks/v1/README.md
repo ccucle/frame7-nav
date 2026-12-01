@@ -1,3 +1,7 @@
+# UnlockDex 1.12.37
+- Added illustrations for all 524 Digimon cards, including white PawnChessmon. Owned cards use color and locked cards use grayscale.
+- Artwork sources: Bandai Digimon Encyclopedia and supplementary character artwork catalogued by Wikimon.
+
 # UnlockDex 1.12.36
 - Added Kalos Generation VI cards and non-pixel illustrations for National Dex #0650 to #0721.
 - Existing Sylveon ownership, old illustrations and all desktop walking motions remain intact.
