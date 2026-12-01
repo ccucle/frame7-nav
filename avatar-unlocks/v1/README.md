@@ -1,3 +1,7 @@
+# UnlockDex 1.12.33
+- Registered 107 Sinnoh Pokemon cards and desktop motions, retaining three existing motions.
+- Aligned Pokemon unlock levels for generations I–IV and fixed National Dex card ordering. Stone Powder prices are unchanged.
+
 # UnlockDex 1.12.32
 - Added desktop walking motions for 135 Hoenn Pokemon, including left/right frames.
 - Cards, Stone Powder purchases, evolutions, and earlier generations remain unchanged.
