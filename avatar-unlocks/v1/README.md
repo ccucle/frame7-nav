@@ -1,3 +1,7 @@
+# UnlockDex 1.12.40
+- The existing Pokemon tab now opens one menu with All, generations I-IX individually, and Mega Pokemon. No changes to unlock or battle rules.
+- Existing Pokemon and Digimon art, desktop walking motions and avatar data remain unchanged.
+
 # UnlockDex 1.12.39
 - Added 94 illustrated Mega Pokemon cards inside the existing Pokemon tab. Read-only catalog, no changes to unlock or battle rules.
 - Existing Pokemon and Digimon art, desktop walking motions and avatar data remain unchanged.
