@@ -1,3 +1,7 @@
+# UnlockDex 1.12.31
+- 135 Hoenn cards and generation, evolution, and special-purchase rules.
+- Card registration only; new artwork and walk animations are not included.
+
 # 해금도감 1.12.30
 - 전체 524종 획득 경로 검수. 진화와 합체가 확인되는 개체는 재료를 표시하고, 그 외 직접 획득은 별도로 구분합니다.
 - 흰색 폰체스몬의 바탕화면 도트 모션과 샤우트몬 X4K 합체를 추가했습니다.
