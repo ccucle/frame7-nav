@@ -1,0 +1,287 @@
+{
+ "filename": "abilities.png",
+ "cellSize": 112,
+ "anchor": [
+  56,
+  56
+ ],
+ "rows": 5,
+ "columns": 5,
+ "frames": [
+  {
+   "row": 0,
+   "col": 0,
+   "name": "파이어",
+   "id": "4304",
+   "file": "frames/02_extra/4304.png",
+   "x": 0,
+   "y": 0,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 0,
+   "col": 1,
+   "name": "스파크",
+   "id": "4311",
+   "file": "frames/02_extra/4311.png",
+   "x": 112,
+   "y": 0,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 0,
+   "col": 2,
+   "name": "커터",
+   "id": "55",
+   "file": "frames/01_body/0055.png",
+   "x": 224,
+   "y": 0,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 0,
+   "col": 3,
+   "name": "소드",
+   "id": "297",
+   "file": "frames/01_body/0297.png",
+   "x": 336,
+   "y": 0,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 0,
+   "col": 4,
+   "name": "버닝",
+   "id": "66",
+   "file": "frames/01_body/0066.png",
+   "x": 448,
+   "y": 0,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 1,
+   "col": 0,
+   "name": "레이저",
+   "id": "4394",
+   "file": "frames/02_extra/4394.png",
+   "x": 0,
+   "y": 112,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 1,
+   "col": 1,
+   "name": "마이크",
+   "id": "4405",
+   "file": "frames/02_extra/4405.png",
+   "x": 112,
+   "y": 112,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 1,
+   "col": 2,
+   "name": "휠",
+   "id": "3394",
+   "file": "frames/02_extra/3394.png",
+   "x": 224,
+   "y": 112,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 1,
+   "col": 3,
+   "name": "해머",
+   "id": "308",
+   "file": "frames/01_body/0308.png",
+   "x": 336,
+   "y": 112,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 1,
+   "col": 4,
+   "name": "파라솔",
+   "id": "319",
+   "file": "frames/01_body/0319.png",
+   "x": 448,
+   "y": 112,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 2,
+   "col": 0,
+   "name": "슬립",
+   "id": "4519",
+   "file": "frames/02_extra/4519.png",
+   "x": 0,
+   "y": 224,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 2,
+   "col": 1,
+   "name": "니들",
+   "id": "3426",
+   "file": "frames/02_extra/3426.png",
+   "x": 112,
+   "y": 224,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 2,
+   "col": 2,
+   "name": "아이스",
+   "id": "143",
+   "file": "frames/01_body/0143.png",
+   "x": 224,
+   "y": 224,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 2,
+   "col": 3,
+   "name": "프리즈",
+   "id": "154",
+   "file": "frames/01_body/0154.png",
+   "x": 336,
+   "y": 224,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 2,
+   "col": 4,
+   "name": "하이점프",
+   "id": "165",
+   "file": "frames/01_body/0165.png",
+   "x": 448,
+   "y": 224,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 3,
+   "col": 0,
+   "name": "빔",
+   "id": "209",
+   "file": "frames/01_body/0209.png",
+   "x": 0,
+   "y": 336,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 3,
+   "col": 1,
+   "name": "스톤",
+   "id": "4596",
+   "file": "frames/02_extra/4596.png",
+   "x": 112,
+   "y": 336,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 3,
+   "col": 2,
+   "name": "볼",
+   "id": "3517",
+   "file": "frames/02_extra/3517.png",
+   "x": 224,
+   "y": 336,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 3,
+   "col": 3,
+   "name": "토네이도",
+   "id": "4605",
+   "file": "frames/02_extra/4605.png",
+   "x": 336,
+   "y": 336,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 3,
+   "col": 4,
+   "name": "크래시",
+   "id": "3551",
+   "file": "frames/02_extra/3551.png",
+   "x": 448,
+   "y": 336,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 4,
+   "col": 0,
+   "name": "라이트",
+   "id": "3579",
+   "file": "frames/02_extra/3579.png",
+   "x": 0,
+   "y": 448,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 4,
+   "col": 1,
+   "name": "백드롭",
+   "id": "3678",
+   "file": "frames/02_extra/3678.png",
+   "x": 112,
+   "y": 448,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 4,
+   "col": 2,
+   "name": "스로우",
+   "id": "3690",
+   "file": "frames/02_extra/3690.png",
+   "x": 224,
+   "y": 448,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 4,
+   "col": 3,
+   "name": "UFO",
+   "id": "3714",
+   "file": "frames/02_extra/3714.png",
+   "x": 336,
+   "y": 448,
+   "width": 112,
+   "height": 112
+  },
+  {
+   "row": 4,
+   "col": 4,
+   "name": "스타로드",
+   "id": "330",
+   "file": "frames/01_body/0330.png",
+   "x": 448,
+   "y": 448,
+   "width": 112,
+   "height": 112
+  }
+ ]
+}
